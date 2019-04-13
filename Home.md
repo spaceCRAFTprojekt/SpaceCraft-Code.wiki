@@ -2,5 +2,4 @@
  
  
 > Ich hab auf GitHub eine sehr schöne Erklärung über das Projekt spaceCRAFT 
-
 _unknown (Alex) über spaceCRAFT_
