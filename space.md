@@ -1,1 +1,1 @@
-Der space-Teil ist eine Weltraumsimulation.
+Der space-Teil WIRD eine Weltraumsimulation.
