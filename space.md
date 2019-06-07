@@ -9,7 +9,7 @@
  * M: Öffnen des Manövermenüs
 
 ## Weiteres:
- * Tab: Wechsel zu [CRAFT](https://github.com/spaceCRAFTprojekt/SpaceCraft.wiki.git)
+ * Tab: Wechsel zu [[CRAFT]]
  * C: Chat öfnnen
 
 ## Chatbefehle:
