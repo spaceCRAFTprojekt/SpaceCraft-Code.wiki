@@ -1,5 +1,7 @@
 **Der space-Teil ist eine Weltraumsimulation, in der der Spieler sein Rauschiff mit Hilfe von Manövern bewegen kann. Und auf anderen [Planeten](https://github.com/spaceCRAFTprojekt/SpaceCraft.wiki.git) landen kann**
 
+![](https://github.com/maxxmodding/BilderSpaceCraft/blob/master/space.PNG) 
+
  # Steuerung
 
 ## Manöver:
