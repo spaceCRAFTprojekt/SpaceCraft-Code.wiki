@@ -1,5 +1,8 @@
 * [[Home]]
+    - [[Spielziel]]
     - [[StartMenü]]
 * [[CRAFT]]
     - [[Blockübersicht]]
 * [[space]]
+    - [[Arbeitsweltraum]]
+    - [[Manöver]]
