@@ -16,6 +16,7 @@
  * Inventar öffnen: I
  * Tab: Wechsel zwischen space & CRAFT
  * Mausrad: Hotbar scrollen
+ * Esc: Menü öffnen
 ## **Crafting:**
  * Im Inventar kann gecraftet werden
 ## **Chatbefehle:**
