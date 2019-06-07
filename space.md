@@ -5,7 +5,7 @@
  # Steuerung
 
 ## Manöver:
- * W: Öffnen des [[Arbeitsweltraumes]], der zum Ausführen von Manövern mit dem Raumschiff benötigt wird
+ * W: Öffnen des [[Arbeitsweltraum]]es, der zum Ausführen von Manövern mit dem Raumschiff benötigt wird
  * M: Öffnen des [[Manöver]]menüs
 
 ## Weiteres:
