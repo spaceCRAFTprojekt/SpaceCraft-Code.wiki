@@ -1,1 +1,1 @@
-Sobald du dich im [[Arbeitswelraum]] befindest, kannst du mit der Taste "M" ein Manöver auswählen und es editieren.
+Sobald du dich im [[Arbeitsweltraum]] befindest, kannst du mit der Taste "M" ein Manöver auswählen und es editieren.
