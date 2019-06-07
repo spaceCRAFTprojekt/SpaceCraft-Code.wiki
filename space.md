@@ -8,5 +8,10 @@
 
 ## Weiteres:
  * Tab: Wechsel zu [CRAFT](https://github.com/spaceCRAFTprojekt/SpaceCraft.wiki.git)
+ * C: Chat öfnnen
+
+## Chatbefehle:
+
+
 
 
