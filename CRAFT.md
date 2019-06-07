@@ -14,7 +14,7 @@
 ## **Weitere:**
  * Chat öffnen: C
  * Inventar öffnen: I
- * Tab: Wechsel zwischen space & CRAFT
+ * Tab: Wechsel zu [space](https://github.com/spaceCRAFTprojekt/SpaceCraft.wiki.git)
  * Mausrad: Hotbar scrollen
  * Esc: Menü öffnen
 ## **Crafting:**
