@@ -1,6 +1,6 @@
 * [[Home]]
     - [[Spielziel]]
-    - [[StartMenü]]
+    - [[Hauptmenü]]
     - [[Multiplayer]]
 * [[CRAFT]]
     - [[Blockübersicht]]
