@@ -5,8 +5,6 @@
 **Nach Öffnen des Spiels gelangt man zuerst ins [Login Menü](https://github.com/spaceCRAFTprojekt/SpaceCraft/wiki/LoginMenü).**
 
 
+***
 
-
- 
- 
-
+**Coded by: [spaceCRAFT-Team](https://github.com/spaceCRAFTprojekt)**
