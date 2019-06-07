@@ -27,3 +27,7 @@
  * !afk: Der Chat gibt „<Spielername> ist jetzt afk.“ aus
  * !giveme<itemname><amount>: Der Spieler erhält die eingegebene Anzahl des eingegebenen Blocks oder Items
 
+
+***
+
+**Hier gelangst du zur [Blockübersicht](https://github.com/spaceCRAFTprojekt/SpaceCraft.wiki.git)**
