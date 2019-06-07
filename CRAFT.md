@@ -1,5 +1,6 @@
 **Wenn man auf einem geeigneten Himmelskörper landet kommt man in eine Blockwelt, ähnlich der Terrarias.**
 
+![](https://github.com/maxxmodding/BilderSpaceCraft/blob/master/craft.PNG)  
 
 # **Steuerung:**
 
