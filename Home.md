@@ -2,7 +2,7 @@
 
 **Es ist im Singleplayer und dem [Multiplayer](https://github.com/spaceCRAFTprojekt/SpaceCraft/wiki/Multiplayer) spielbar.**
 
-**Nach Öffnen des Spiels gelangt man zuerst ins [Startmenü](https://github.com/spaceCRAFTprojekt/SpaceCraft/wiki/LoginMenü).**
+**Nach Öffnen des Spiels gelangt man zuerst ins [Startmenü](https://github.com/spaceCRAFTprojekt/SpaceCraft/wiki/StartMenü).**
 
 
 ***
