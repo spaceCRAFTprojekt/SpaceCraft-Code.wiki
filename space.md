@@ -11,7 +11,12 @@
  * C: Chat öfnnen
 
 ## Chatbefehle:
-
+ * !logout: man verlässt das Spiel und kehrt ins Hauptmenü zurück
+ * !witzig: Der Chat gibt „<Spielername> findet diese Aussage witzig.“ aus
+ * !nichtwitzig: Der Chat gibt „<Spielername> findet diese Aussage nicht witzig.“ aus
+ * !hello: Der Chat gibt „Es hat jemand Hallo geschrieben.“ aus
+ * !afk: Der Chat gibt „<Spielername> ist jetzt afk.“ aus
+ * !giveme<itemname><amount>: Der Spieler erhält die eingegebene Anzahl des eingegebenen Blocks oder Items
 
 
 
