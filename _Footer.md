@@ -1,5 +1,5 @@
 Dieses Projekt wurde unterstützt durch:
-* schweißtreibdene Arbeit
+* schweißtreibende Arbeit
 * kurze Nächte
 * laaange Konversationen und Diskussionen
 
