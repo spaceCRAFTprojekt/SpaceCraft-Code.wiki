@@ -2,6 +2,7 @@
     - [[Spielziel]]
     - [[Hauptmenü]]
     - [[Multiplayer]]
+    - [[Allgemeine Steuerung]]
     - [[Chatbefehle]]
 * [[CRAFT]]
     - [[Blockübersicht]]
