@@ -16,10 +16,10 @@
  * Inventar öffnen: I
  * Mausrad: Hotbar scrollen
 
-Siehe auch [[Allgemeine Steuerung]].
+Siehe auch [[Allgemeine Steuerung]]
 ## **Crafting:**
  * Im Inventar kann gecraftet werden
 
 ***
 
-**Hier gelangst du zur [Blockübersicht](https://github.com/spaceCRAFTprojekt/SpaceCraft.wiki.git)**
+**Hier gelangst du zur [Blockübersicht](https://github.com/spaceCRAFTprojekt/SpaceCraft.wiki.git)**.
