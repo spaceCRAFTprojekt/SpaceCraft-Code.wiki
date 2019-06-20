@@ -6,3 +6,4 @@
 | Tree   | Block |   | 
 | Wooden Planks    |  CraftBlock |   | 
 | Chest   | CraftBlock |   | 
+| RocketController | CraftBlock | |
