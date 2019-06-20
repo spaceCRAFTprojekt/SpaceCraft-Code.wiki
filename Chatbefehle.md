@@ -1,4 +1,3 @@
-## Chatbefehle
 Chatbefehle werden immer mit einem ! eingeleitet.
 
 ### Liste aller Chatbefehle:
