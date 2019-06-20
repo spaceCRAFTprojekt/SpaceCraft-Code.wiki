@@ -15,6 +15,7 @@
 ## **Weitere:**
  * Inventar öffnen: I
  * Mausrad: Hotbar scrollen
+
 Siehe auch [[Allgemeine Steuerung]].
 ## **Crafting:**
  * Im Inventar kann gecraftet werden
