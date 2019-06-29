@@ -21,3 +21,4 @@
 | Roof Tile | CraftBlock | |
 | Note Block | CraftBlock | |
 | Paper    | Item |   |
+| Stick    | Item |   |
