@@ -3,6 +3,7 @@
 | Dirt     | Block |  |
 | Grass   | Block |   |  
 | Stone    | Block |   | 
+| Sand    | Block |   |
 | Tree   | Block |   | 
 | Iron Ore   | Block |   | 
 | Silver Ore   | Block |   | 
@@ -11,3 +12,4 @@
 | Chest   | CraftBlock |   | 
 | RocketController | CraftBlock | |
 | Glass | CraftBlock | |
+| Paper    | Item |   |
