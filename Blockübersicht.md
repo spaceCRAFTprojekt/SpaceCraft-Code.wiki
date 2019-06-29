@@ -14,5 +14,6 @@
 | Glass | CraftBlock | |
 | Door | CraftBlock | |
 | Table | CraftBlock | |
+| Piston | CraftBlock | |
 | Roof Tile | CraftBlock | |
 | Paper    | Item |   |
