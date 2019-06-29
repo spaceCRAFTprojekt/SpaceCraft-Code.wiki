@@ -12,4 +12,7 @@
 | Chest   | CraftBlock |   | 
 | RocketController | CraftBlock | |
 | Glass | CraftBlock | |
+| Door | CraftBlock | |
+| Table | CraftBlock | |
+| Roof Tile | CraftBlock | |
 | Paper    | Item |   |
