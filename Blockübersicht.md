@@ -4,6 +4,10 @@
 | Grass   | Block |   |  
 | Stone    | Block |   | 
 | Tree   | Block |   | 
+| Iron Ore   | Block |   | 
+| Silver Ore   | Block |   | 
+| Gold Ore | Block |   | 
 | Wooden Planks    |  CraftBlock |   | 
 | Chest   | CraftBlock |   | 
 | RocketController | CraftBlock | |
+| Glass | CraftBlock | |
