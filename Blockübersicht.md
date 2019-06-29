@@ -1,3 +1,4 @@
+**Eine kurze Übersicht über alle zur Zeit verfügbaren Blöcke in [[CRAFT]]**
 | Name     | Gruppe | Bild |
 | :---      | :---    | :---  |
 | Dirt     | Block |  |
