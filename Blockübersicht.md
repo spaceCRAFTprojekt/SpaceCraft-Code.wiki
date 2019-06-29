@@ -7,6 +7,7 @@
 | Stone    | Block |   | 
 | Sand    | Block |   |
 | Tree   | Block |   | 
+| Leaves   | Block |   | 
 | Iron Ore   | Block |   | 
 | Silver Ore   | Block |   | 
 | Gold Ore | Block |   | 
@@ -18,4 +19,5 @@
 | Table | CraftBlock | |
 | Piston | CraftBlock | |
 | Roof Tile | CraftBlock | |
+| Note Block | CraftBlock | |
 | Paper    | Item |   |
