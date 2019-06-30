@@ -6,7 +6,7 @@ Um ein Manöver zu machen, muss zuerst ein Arbeitsweltraum erstellt werden. In d
  # Steuerung
 
 ## Manöver:
- * W: Öffnen/Schließen des [[Arbeitsweltraum]]s
- * M: Öffnen des [[Manöver]]menüs, wenn man sich im [[Arbeitsweltraum]] befindet
+ * **W**: Öffnen/Schließen des [[Arbeitsweltraum]]s
+ * **M**: Öffnen des [[Manöver]]menüs, wenn man sich im [[Arbeitsweltraum]] befindet
 
 Siehe auch [[Allgemeine Steuerung]]
