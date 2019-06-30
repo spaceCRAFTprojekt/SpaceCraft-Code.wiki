@@ -5,16 +5,16 @@
 # **Steuerung:**
 
 ## **Bewegung:**
- * Oben: W
- * Links: A
- * Unten: S
- * Rechts: D
+ * **W**: nach oben
+ * **A**: nach links
+ * **S**: nach unten
+ * **D**: nach rechts
 ## **Interaktion mit Blöcken:**
- * Rechtsklick: Ausgewählten Block aus der Hotbar platzieren
- * Linksklick: Block abbauen
+ * **Rechtsklick**: Ausgewählten Block aus der Hotbar platzieren
+ * **Linksklick**: Block abbauen
 ## **Weitere:**
- * Inventar öffnen: I
- * Mausrad: Hotbar scrollen
+ * **I**: Inventar öffnen
+ * **Mausrad**: Hotbar scrollen
 
 Siehe auch [[Allgemeine Steuerung]]
 ## **Crafting:**
